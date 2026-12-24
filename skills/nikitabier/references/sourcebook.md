@@ -1,0 +1,44 @@
+# Nikita Bier’s public work
+
+Research cut on 21 December 2026. Public professional record, selected for product decisions. The 29 X links below came from two Grok searches and were checked on X. Dates use UTC from the post IDs. The notes combine paraphrase and practical interpretation. Personal accounts, especially numerical claims, are self-reports unless independently supported.
+
+## Cases and listening guide
+
+- **Politify → Outline → Five.** An election calculator connected policy to a voter’s own finances. Government buyers pulled the team toward a different sales motion. Bier describes preferring consumer distribution in [Lenny’s interview at 06:08](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=368s). [UC Berkeley](https://scet.berkeley.edu/nikitabier/) documents his 2012 graduation, Five cofounding and campus hangout. Ask who benefits, who buys and whether the team wants to serve that buyer.
+- **tbh, 2017.** After many attempts, the team combined a compliment ritual on Snapchat with demand for anonymous feedback. Restricting responses to positive polls reduced writing effort and abuse opportunities. Concentrating classmates made the initial test interpretable. Separate this seeding technique from subsequent spread. Hear [the origin](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=825s), [launch mechanics](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=1200s) and [live support](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=1938s). Facebook acquired tbh and [announced closure for low usage in 2018](https://about.fb.com/news/2018/07/hello-tbh-moving-on/).
+- **Facebook.** [At 42:19](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=2539s) Bier contrasts structured growth analysis with slow decisions across functions. His critique of product management favors people who can change the actual interaction. Retain a short record of design decisions and their evidence.
+- **Gas, 2022–23.** [Rebuilding the idea](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=3482s) exposed changed SMS friction. Multiple launches tested the invitation path and even the social cost of sending an app’s name. More exposure for overlooked members addressed unequal participation. [A false rumor](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=3864s) reached schools and reviews. Treat safety reports seriously and verify facts before responding. [Discord acquired Gas](https://techcrunch.com/2023/01/17/discord-acquires-gas-a-compliments-based-social-media-app-for-teens/) with a paid hint feature and [later announced closure](https://techcrunch.com/2023/10/19/discord-kills-gas-anonymous-compliments-app-bought-nine-months-ago/). Never promise anonymity that a paid feature compromises.
+- **Advising.** [Gas lessons](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=4296s) distinguish testing use, local sharing and transfer. [Dupe](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=5213s) turned a product URL into a shortcut for shopping comparisons. The demonstration doubled as instructions. [Founder advice](https://www.youtube.com/watch?v=bhnfZhJWCWY&t=5513s) connects the ad, product and invitation. See the [full episode and chapter index](https://www.lennysnewsletter.com/p/how-to-consistently-go-viral-nikita-bier).
+- **X.** [Joined as product head in July 2025](https://techcrunch.com/2025/07/01/nikita-bier-joins-x-as-head-of-product-ive-officially-posted-my-way-to-the-top/) and [stepped back in August 2026](https://techcrunch.com/2026/08/05/nikita-bier-steps-down-as-xs-head-of-product/). For further listening see Michael Mignano’s [Out of Office](https://www.youtube.com/watch?v=tF4j4LB-2rk) and [CROSS DIG on spam and AI](https://www.youtube.com/watch?v=2fAIZ0tlQZc). Use the dated posts below for specific decisions.
+
+## Original posts
+
+- 2019-04-11 [Advice quality](https://x.com/nikitabier/status/1116367331167334401) — Ask whether the adviser found initial demand or optimized a product that already had it.
+- 2021-07-15 [Career timing](https://x.com/nikitabier/status/1415664885900353552) — He discounts waiting for big-company experience. Treat that as a founder’s bias when hiring.
+- 2022-01-12 [Life transitions](https://x.com/nikitabier/status/1481118420762431491) — Look for a new job, school or venture that suddenly makes a habit negotiable.
+- 2022-11-04 [Second ventures](https://x.com/nikitabier/status/1588589923271335936) — Switching markets can discard the small advantages that matter in a competitive category.
+- 2022-12-23 [Founder design](https://x.com/nikitabier/status/1606154421951287296) — He argues for direct founder ownership of core interactions. His absolute claim is opinion.
+- 2022-12-26 [Sharing](https://x.com/nikitabier/status/1607271350984658945) — Watch for improvised screenshots or proof from a comparable product before building sharing tools.
+- 2022-12-29 [Signup](https://x.com/nikitabier/status/1608310890243444738) — Gas reportedly needed 15 taps through profile completion and no typing. Count effort in your own flow.
+- 2022-12-29 [Seasonality](https://x.com/nikitabier/status/1608322150146146305) — A school calendar can revive activity. Compare equivalent periods.
+- 2023-03-18 [Surges](https://x.com/nikitabier/status/1637179063403008000) — Rapid growth strained support, authentication and storage. Prepare fallbacks before widening distribution.
+- 2024-02-06 [Cost of learning](https://x.com/nikitabier/status/1754896706880127185) — He reports $600 daily for an 800-person prototype. Waiting for a cheaper graph implementation risked missing the school term.
+- 2024-02-13 [Channel decay](https://x.com/nikitabier/status/1757436313622479138) — The route to market changed between tbh and Gas. Recheck platform constraints before relying on precedent.
+- 2024-04-03 [Early projects](https://x.com/nikitabier/status/1775546633289085057) — A small useful release can earn credibility and collaborators for a larger one.
+- 2024-08-16 [Durability](https://x.com/nikitabier/status/1824491565622104552) — He sees distribution as more reproducible than enduring social habits. Measure persistence separately.
+- 2024-12-04 [Solo utility](https://x.com/nikitabier/status/1864386996522643827) — He credits a clearer name and a shareable signup result together. Their individual effects remain unknown.
+- 2025-10-04 [Ranking rebuild](https://x.com/nikitabier/status/1974301910401499265) — He claims higher engagement alongside fewer low-quality videos. No controlled estimate here.
+- 2025-10-12 [Web links](https://x.com/nikitabier/status/1977422602328232415) — Announced a visibility experiment. The stated goal gives no guarantee of equal reach.
+- 2026-01-17 [Reply incentives](https://x.com/nikitabier/status/2012374900426903879) — He linked spam to payout rules and described moving rewards toward timeline views.
+- 2026-01-20 [Interest discovery](https://x.com/nikitabier/status/2013410692444102793) — A contact list cannot recreate the niche interests a veteran reader curated over years.
+- 2026-01-28 [Founder audience](https://x.com/nikitabier/status/2016563117791293533) — He says he waited until Gas led the chart before publicizing it himself.
+- 2026-05-10 [Social expertise](https://x.com/nikitabier/status/2053546316136124662) — A wry reply about the scarcity of graph-building experience. Use the named skills as interview topics only.
+- 2026-07-16 [Creator abuse](https://x.com/nikitabier/status/2077774853650944028) — Described enforcement on solicited engagement and reassigning credit for duplicates. Check false positives.
+- 2026-07-17 [Feed correction](https://x.com/nikitabier/status/2078030057600381082) — He described custom timeline activity influencing recommendations.
+- 2026-07-25 [Incident response](https://x.com/nikitabier/status/2080922765876699394) — He distinguished stopping an attack from the later recovery of feed quality.
+- 2026-07-28 [Link placement](https://x.com/nikitabier/status/2082217171506344297) — He advised against needing links in replies. Recheck before making current tactical claims.
+- 2026-08-05 [Handover](https://x.com/nikitabier/status/2085105586966827343) — He described rebuilding timeline, onboarding, chat and notifications and moving to an advisory role.
+- 2026-09-01 [Mature growth](https://x.com/nikitabier/status/2094857321654694294) — Doubling a mature product’s growth rate was his framing of difficulty. This is no measurement of a doubling.
+- 2026-11-04 [Web rewrite](https://x.com/nikitabier/status/2118057023690637375) — He identified the web stack as a constraint on release speed. Verify the specific bottleneck before proposing a rewrite.
+- 2026-11-12 [Hiring](https://x.com/nikitabier/status/2120925316273356889) — Pair domain expertise with someone willing to question inherited assumptions.
+- 2026-11-21 [Decision memory](https://x.com/nikitabier/status/2124036566511472763) — Knowing the history of details helps a founder notice when new evidence invalidates old choices.

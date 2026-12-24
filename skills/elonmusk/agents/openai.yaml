@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elon Musk · independent guide"
+  short_description: "Challenge requirements and improve throughput for builders"
+  default_prompt: "Use $elonmusk to find and remove wasted work in this build."

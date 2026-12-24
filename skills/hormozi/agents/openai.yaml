@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alex Hormozi · independent guide"
+  short_description: "Design offers for builders"
+  default_prompt: "Use $hormozi to fix the biggest friction point in onboarding."

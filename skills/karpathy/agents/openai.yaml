@@ -1,0 +1,4 @@
+interface:
+  display_name: "Andrej Karpathy · independent guide"
+  short_description: "Debug models for builders"
+  default_prompt: "Use $karpathy to find the smallest failing case and fix it."

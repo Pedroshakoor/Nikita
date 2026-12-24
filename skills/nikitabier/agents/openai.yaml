@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nikitabier"
+  short_description: "Apply Nikita Bier’s product and growth playbook"
+  default_prompt: "Use $nikitabier to find the biggest constraint on my product and design one test that could change our next decision."
